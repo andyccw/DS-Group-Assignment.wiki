@@ -11,7 +11,7 @@
 7. Model Criticism and Selection
 
 
-Deliverables:
+### Deliverables:
 
 A 10 minute presentation in class for your peers showcasing;
 * Exploratory Data Analysis
@@ -19,4 +19,4 @@ A 10 minute presentation in class for your peers showcasing;
 * Checking whether the preconditions for linear regression have been met
 * Evaluation of model's strengths and weaknesses
 
-Audiences can be assumed to understand all your technical points, so don't be afraid to dive into the code to showcase your solutions! iPython notebook comes with a slideshow mode, consider [using it](http://www.damian.oquanta.info/posts/make-your-slides-with-ipython.html)
+Audiences can be assumed to understand all your technical points, so don't be afraid to dive into the code to showcase your solutions! iPython notebook comes with a slideshow mode, consider _[using it](http://www.damian.oquanta.info/posts/make-your-slides-with-ipython.html)_
