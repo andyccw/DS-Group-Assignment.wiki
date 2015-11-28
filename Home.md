@@ -1,6 +1,6 @@
-# DS Group Assignment:
+## DS Group Assignment:
 
-## **Steps in Regression Analysis**
+### **Steps in Regression Analysis**
 
 1. Statement of the Problem 
 2. Selection of Potentially Relevant Variables
