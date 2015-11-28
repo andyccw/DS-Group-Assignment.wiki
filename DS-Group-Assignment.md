@@ -1,6 +1,3 @@
-## DS Group Assignment:
-
-
 ### Deliverables:
 
 A 10 minute presentation in class for your peers showcasing;
